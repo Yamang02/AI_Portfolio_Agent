@@ -1,0 +1,1426 @@
+{
+  "config": {
+    "configFile": "D:\\Git\\AI_PortFolio\\ai-service\\demo\\tests\\e2e\\playwright.config.ts",
+    "rootDir": "D:/Git/AI_PortFolio/ai-service/demo/tests/e2e/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "reports/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "D:/Git/AI_PortFolio/ai-service/demo/tests/e2e/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/Git/AI_PortFolio/ai-service/demo/tests/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 6,
+    "webServer": {
+      "command": "cd ../../.. && python ai_service/demo/main.py",
+      "url": "http://localhost:7860",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "document-load\\basic-functionality.spec.ts",
+      "file": "document-load/basic-functionality.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "DocumentLoad 기본 기능 테스트",
+          "file": "document-load/basic-functionality.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "DocumentLoad 탭이 활성화된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4f8abd15a8c4990b2863-62e25d6ccbb44700a2f9",
+              "file": "document-load/basic-functionality.spec.ts",
+              "line": 14,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터 로드 버튼을 클릭할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4f8abd15a8c4990b2863-a5160b4a186e684bdae4",
+              "file": "document-load/basic-functionality.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "문서 추가 폼이 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4f8abd15a8c4990b2863-26363db4440b7428402d",
+              "file": "document-load/basic-functionality.spec.ts",
+              "line": 33,
+              "column": 7
+            },
+            {
+              "title": "새로고침 버튼이 동작한다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4f8abd15a8c4990b2863-8980ae851bb97d53cd46",
+              "file": "document-load/basic-functionality.spec.ts",
+              "line": 43,
+              "column": 7
+            },
+            {
+              "title": "문서 관리 버튼들이 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4f8abd15a8c4990b2863-44742a77b121dfb26225",
+              "file": "document-load/basic-functionality.spec.ts",
+              "line": 54,
+              "column": 7
+            },
+            {
+              "title": "문서 선택 드롭다운이 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4f8abd15a8c4990b2863-c33223b3dcc2c6f79250",
+              "file": "document-load/basic-functionality.spec.ts",
+              "line": 62,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\debug-dropdown-v2.spec.ts",
+      "file": "document-load/debug-dropdown-v2.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Gradio 드롭다운 구조 분석",
+          "file": "document-load/debug-dropdown-v2.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Gradio 드롭다운 실제 동작 확인",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "41f74ab8daf98822b635-f43687b34637392ae8eb",
+              "file": "document-load/debug-dropdown-v2.spec.ts",
+              "line": 14,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\debug-dropdown.spec.ts",
+      "file": "document-load/debug-dropdown.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "드롭다운 디버깅",
+          "file": "document-load/debug-dropdown.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "샘플 데이터 로드 후 드롭다운 구조 분석",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d2815b74f0e780dc147c-0ef89c712c1d9d983ca9",
+              "file": "document-load/debug-dropdown.spec.ts",
+              "line": 14,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\document-add.spec.ts",
+      "file": "document-load/document-add.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "문서 추가 테스트",
+          "file": "document-load/document-add.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "문서 추가 폼이 정상적으로 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-6c40211b782a320f8a8a",
+              "file": "document-load/document-add.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "새 문서를 성공적으로 추가할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-6b746610dd8270e2b32a",
+              "file": "document-load/document-add.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "문서 추가 후 목록이 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-ce2ca46f5a3ee8ff574a",
+              "file": "document-load/document-add.spec.ts",
+              "line": 32,
+              "column": 7
+            },
+            {
+              "title": "빈 내용으로는 문서를 추가할 수 없다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-5c525c9ebe7d8ba7701f",
+              "file": "document-load/document-add.spec.ts",
+              "line": 46,
+              "column": 7
+            },
+            {
+              "title": "긴 문서도 성공적으로 추가할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-9901ba1d77ca5fdbd0b1",
+              "file": "document-load/document-add.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "특수 문자가 포함된 문서를 추가할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-10330f2ab1d472a19958",
+              "file": "document-load/document-add.spec.ts",
+              "line": 66,
+              "column": 7
+            },
+            {
+              "title": "여러 문서를 연속으로 추가할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-a2b517520209872f5002",
+              "file": "document-load/document-add.spec.ts",
+              "line": 89,
+              "column": 7
+            },
+            {
+              "title": "문서 입력 필드가 추가 후 초기화되지 않는다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "91d3d67d2b6122671795-ac2d44afdb8bdeceb142",
+              "file": "document-load/document-add.spec.ts",
+              "line": 112,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\document-content-view.spec.ts",
+      "file": "document-load/document-content-view.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "문서 내용 보기 테스트",
+          "file": "document-load/document-content-view.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "문서 선택 드롭다운이 정상적으로 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-eb4b2e6a680982228416",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "초기 상태에서 문서 내용 안내 메시지가 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-613e8142748e8223ea03",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 21,
+              "column": 7
+            },
+            {
+              "title": "문서 추가 후 드롭다운에 문서가 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-c50b6709c329c490d5fd",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 26,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터 로드 후 여러 문서가 드롭다운에 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-026a6933680de8b7e832",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 36,
+              "column": 7
+            },
+            {
+              "title": "문서 선택 후 내용 보기가 정상 동작한다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-398603414536cbee1a92",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 46,
+              "column": 7
+            },
+            {
+              "title": "추가한 문서의 내용을 올바르게 표시한다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-04fff220900585d9821e",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 63,
+              "column": 7
+            },
+            {
+              "title": "문서를 선택하지 않고 내용 보기를 클릭하면 적절한 처리가 된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-d03c091f2330907dd1f0",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 81,
+              "column": 7
+            },
+            {
+              "title": "다른 문서로 변경 시 내용이 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-7a478902bc5c0e107735",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 89,
+              "column": 7
+            },
+            {
+              "title": "긴 문서 내용이 적절히 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-4916317d828383b8b8f4",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 109,
+              "column": 7
+            },
+            {
+              "title": "HTML이나 마크다운 콘텐츠가 적절히 렌더링된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "dc73e1a2a741a58114be-3c523bfe095512ddafad",
+              "file": "document-load/document-content-view.spec.ts",
+              "line": 128,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\document-delete.spec.ts",
+      "file": "document-load/document-delete.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "문서 삭제 테스트",
+          "file": "document-load/document-delete.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "문서 삭제 버튼들이 정상적으로 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-ae6a1b3ad60b0005200d",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "초기 상태에서 삭제 안내 메시지가 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-0526fe8effe436d75b75",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 24,
+              "column": 7
+            },
+            {
+              "title": "선택한 문서를 성공적으로 삭제할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-04baf615140f0ed6f685",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 29,
+              "column": 7
+            },
+            {
+              "title": "문서를 선택하지 않고 삭제 버튼을 클릭하면 적절한 처리가 된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-c8429aed3bcc44a6a15b",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 52,
+              "column": 7
+            },
+            {
+              "title": "모든 문서를 성공적으로 삭제할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-b3c158158c0149699c2b",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 60,
+              "column": 7
+            },
+            {
+              "title": "문서 삭제 후 미리보기가 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-46a624364a9d9d7a4804",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 80,
+              "column": 7
+            },
+            {
+              "title": "여러 문서 중 하나만 삭제하면 나머지는 유지된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-fc8b425013ba8646e882",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 101,
+              "column": 7
+            },
+            {
+              "title": "삭제 후 드롭다운이 초기화된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-46fcb9794f76a7635d8d",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 132,
+              "column": 7
+            },
+            {
+              "title": "삭제 작업이 완료된 후 버튼이 다시 활성화된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-7911653598a6648dff7e",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 151,
+              "column": 7
+            },
+            {
+              "title": "삭제 확인 없이 즉시 삭제된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b9792314ac438918daa6-ad8b89a46a847719ed7d",
+              "file": "document-load/document-delete.spec.ts",
+              "line": 164,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\document-operations.spec.ts",
+      "file": "document-load/document-operations.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "DocumentLoad 문서 작업 테스트",
+          "file": "document-load/document-operations.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "문서를 추가할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-b8c5eca8934321174ee8",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 14,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터를 로드할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-995e271f995c62ffeb3c",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 37,
+              "column": 7
+            },
+            {
+              "title": "문서 내용을 볼 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-7579a7d8d6637bc2e06d",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 60,
+              "column": 7
+            },
+            {
+              "title": "개별 문서를 삭제할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-687b82c2b29996b499a2",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 88,
+              "column": 7
+            },
+            {
+              "title": "모든 문서를 삭제할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-b961d1edac19008d4385",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 116,
+              "column": 7
+            },
+            {
+              "title": "문서 목록을 새로고침할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-d3e5f4185fed4da974d9",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 132,
+              "column": 7
+            },
+            {
+              "title": "여러 문서를 연속으로 추가할 수 있다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-9a12f40a681a79271956",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 144,
+              "column": 7
+            },
+            {
+              "title": "빈 내용으로 문서 추가 시 오류 메시지 표시",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-92619da3ddfffaa0ab82",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 169,
+              "column": 7
+            },
+            {
+              "title": "빈 출처로 문서 추가 시 오류 메시지 표시",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8aff30232c452bbc95fd-4324253452569eb61c7a",
+              "file": "document-load/document-operations.spec.ts",
+              "line": 185,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\document-preview.spec.ts",
+      "file": "document-load/document-preview.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "문서 미리보기 테스트",
+          "file": "document-load/document-preview.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "초기 상태에서 미리보기 안내 메시지가 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-78b0a7d7d6518b34d970",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "새로고침 버튼이 정상적으로 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-016dfdbfcf7eb0b35cb0",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 18,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터 로드 후 미리보기가 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-b5b592e68dc91a3d453e",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 26,
+              "column": 7
+            },
+            {
+              "title": "문서 추가 후 미리보기가 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-fd2ec5df309498ea9e9f",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 37,
+              "column": 7
+            },
+            {
+              "title": "새로고침 버튼 클릭 시 최신 상태로 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-3fba43e461034529d21b",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 47,
+              "column": 7
+            },
+            {
+              "title": "문서 목록이 HTML 형태로 적절히 렌더링된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-83f57f43ab19b0b7408c",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 59,
+              "column": 7
+            },
+            {
+              "title": "여러 문서 추가 후 미리보기에 모든 문서가 반영된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-79abfab08e6a8c78ca29",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 70,
+              "column": 7
+            },
+            {
+              "title": "미리보기 영역이 스크롤 가능하다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-d28d10fbaedaeef98946",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 89,
+              "column": 7
+            },
+            {
+              "title": "미리보기 내용이 실시간으로 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "19d25ce69cf1e68a5a39-965681653344207d7f0e",
+              "file": "document-load/document-preview.spec.ts",
+              "line": 103,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "document-load\\sample-data-load.spec.ts",
+      "file": "document-load/sample-data-load.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "샘플 데이터 로드 테스트",
+          "file": "document-load/sample-data-load.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "DocumentLoad 탭이 정상적으로 표시된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "37cc587eb51222d5c5ae-4f9275089871b7cf38ec",
+              "file": "document-load/sample-data-load.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터 로드 버튼이 클릭 가능하다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "37cc587eb51222d5c5ae-e9a9d78cb13447142b1c",
+              "file": "document-load/sample-data-load.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터가 성공적으로 로드된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "37cc587eb51222d5c5ae-cae6ac3f4e8d1f543759",
+              "file": "document-load/sample-data-load.spec.ts",
+              "line": 25,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터 로드 후 문서 목록이 업데이트된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "37cc587eb51222d5c5ae-5ab96bc86b1c0bf05a21",
+              "file": "document-load/sample-data-load.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터 로드 중 버튼 상태가 변경된다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "37cc587eb51222d5c5ae-4b7994b585d11a3cce35",
+              "file": "document-load/sample-data-load.spec.ts",
+              "line": 45,
+              "column": 7
+            },
+            {
+              "title": "샘플 데이터를 여러 번 로드해도 정상 동작한다",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "37cc587eb51222d5c5ae-eef58df23bab5e012c56",
+              "file": "document-load/sample-data-load.spec.ts",
+              "line": 54,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-14T00:22:46.146Z",
+    "duration": 495.2149999999999,
+    "expected": 0,
+    "skipped": 60,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
